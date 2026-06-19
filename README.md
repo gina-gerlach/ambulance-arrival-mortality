@@ -91,12 +91,12 @@ Additional subgroup and interaction analyses assessed heterogeneity across:
 
 ### Mortality Association
 
-| Model                    | Odds Ratio for Mortality |
-| ------------------------ | ------------------------ |
-| Unadjusted               | 2.19                     |
-| Demographics Adjusted    | 1.33                     |
-| Fully Adjusted           | 1.52                     |
-| Propensity Score Matched | 1.41                     |
+| Model | Odds Ratio for Mortality |
+|---|---:|
+| Unadjusted | 2.19 |
+| Demographics Adjusted | 1.33 |
+| Fully Adjusted | 1.52 |
+| Propensity Score Matched | 1.41 |
 
 Ambulance arrival remained significantly associated with mortality across all models.
 
@@ -152,7 +152,7 @@ Robust EMS evaluation requires routine linkage of prehospital and hospital datas
 ```text
 ems-arrival-mortality-analysis/
 ├── README.md
-├── scripts/
+├── notebooks/
 │   └── ambulance_mortality_analysis.R
 ├── figures/
 │   ├── adjusted_odds_ratios.png
