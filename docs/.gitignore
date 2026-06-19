@@ -1,0 +1,19 @@
+# Data / databases
+data/
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# R Markdown artifacts
+*_cache/
+*_files/
+
+# OS files
+.DS_Store
